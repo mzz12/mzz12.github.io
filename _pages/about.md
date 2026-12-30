@@ -27,8 +27,8 @@ My research interests lie in optimizing the performance, energy, cost, and priva
 
 # 📝 Publications 
 
-Axon: Asynchronous Global KV-Aware Scheduling Across Distributed Instances for Agentic Workloads.
-- Accepted by **ATC' 26 (CCF-A, CSRanking)** (to appear).
+[Axon: Asynchronous Global KV-Aware Scheduling Across Distributed Instances for Agentic Workloads.](https://dl.acm.org/doi/10.1145/3828523.3857095)
+- Accepted by **ATC' 26 (CCF-A, CSRanking)**.
 - Authors: Yuqi Qiu, Jinting Zou, **Zizhao Mo (Co-Corresponding author)**, Junlin Chen, Liao Chen, Huanle Xu, Guoyao Xu, Guodong Yang, Liping Zhang, Chengzhong Xu (2026).
 
 ETH: Data-Balanced Heterogeneous Pipeline Parallelism for Training Large Models
